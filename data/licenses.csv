@@ -1,0 +1,30 @@
+user_id,department,employee_status,tool,monthly_cost_eur,last_login_date
+USR-1001,Engineering,active,M365 E3,35.70,2026-12-30
+USR-1001,Engineering,active,Jira,8.50,2026-12-29
+USR-1001,Engineering,active,Confluence,6.00,2026-12-28
+USR-1002,Engineering,active,M365 E3,35.70,2026-12-30
+USR-1002,Engineering,active,Jira,8.50,2026-12-30
+USR-1002,Engineering,active,Slack Pro,8.25,2026-12-30
+USR-1003,Engineering,active,Adobe CC,62.99,2026-09-18
+USR-1004,Marketing,offboarded,M365 E3,35.70,2026-11-14
+USR-1004,Marketing,offboarded,Adobe CC,62.99,2026-11-12
+USR-1005,Marketing,active,M365 E3,35.70,2026-12-29
+USR-1005,Marketing,active,Adobe CC,62.99,2026-12-27
+USR-1005,Marketing,active,Slack Pro,8.25,2026-12-30
+USR-1006,Marketing,active,Zoom,13.99,2026-09-25
+USR-1007,Sales,active,M365 E3,35.70,2026-12-30
+USR-1007,Sales,active,Zoom,13.99,2026-12-29
+USR-1007,Sales,active,Jira,8.50,2026-08-24
+USR-1008,Sales,active,M365 E3,35.70,2026-12-23
+USR-1008,Sales,active,Slack Pro,8.25,2026-12-23
+USR-1009,Sales,offboarded,M365 E3,35.70,2026-10-15
+USR-1009,Sales,offboarded,Zoom,13.99,2026-10-14
+USR-1010,Operations,active,M365 E3,35.70,2026-12-30
+USR-1010,Operations,active,Zoom,13.99,2026-10-05
+USR-1011,Operations,active,Confluence,6.00,2026-12-21
+USR-1012,Finance,active,M365 E3,35.70,2026-12-30
+USR-1012,Finance,active,Confluence,6.00,2026-10-12
+USR-1012,Finance,active,Slack Pro,8.25,2026-09-28
+USR-1013,Engineering,offboarded,Jira,8.50,2026-11-27
+USR-1013,Engineering,offboarded,Confluence,6.00,2026-11-27
+USR-1014,HR,active,M365 E3,35.70,2026-12-29
